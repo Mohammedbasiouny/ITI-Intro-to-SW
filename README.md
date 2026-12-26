@@ -1,80 +1,80 @@
 # ATM Banking System
 
-A C++ console-based **ATM Banking System** developed for the ITI Software Engineering course. It models core banking operations—user authentication, account management, deposits, withdrawals, transfers, and transaction logging—with CSV-based persistence.
+A C++14 console-based **ATM Banking System** developed for the ITI Software Engineering course by a 5-person team using Jira and GitHub.
 
-## Project Structure
+> **Project Status:** Repository structure, CI/CD, and engineering workflow are set up. Source files (`src/`), documentation (`docs/`), and CSV data (`data/`) are currently placeholders awaiting team implementation.
+
+## Planned Scope & Features
+
+- **Authentication:** PIN-based customer and admin login (`AuthenticationService`).
+- **Customer Operations:** Balance inquiry, cash deposit, cash withdrawal, fund transfer, and transaction history.
+- **Admin Operations:** Account management and system oversight.
+- **Persistence:** CSV-backed storage (`data/accounts.csv`, `data/transactions.csv`) via `FileStorage`.
+
+## Technology
+
+- **Language:** C++14 (`-std=c++14`)
+- **Build:** `Makefile` (`g++` with `-Wall -Wextra -Wpedantic`)
+- **CI:** GitHub Actions (`.github/workflows/ci.yml`)
+- **Project Management:** Jira + GitHub Pull Requests
+
+## Repository Structure
 
 ```text
 ATM-Banking-System/
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   ├── workflows/ci.yml
+│   └── pull_request_template.md
 ├── docs/
-│   ├── requirements/
-│   │   ├── project-overview.md
-│   │   ├── functional-requirements.md
-│   │   ├── non-functional-requirements.md
-│   │   ├── use-cases.md
-│   │   └── glossary.md
-│   ├── uml/
-│   │   ├── use-case/
-│   │   ├── class/
-│   │   ├── activity/
-│   │   └── sequence/
-│   ├── testing/
-│   │   ├── test-plan.md
-│   │   └── test-cases.md
-│   ├── architecture/
-│   │   ├── architecture.md
-│   │   └── design-decisions.md
-│   └── ai-usage.md
+│   ├── architecture/          # System architecture & design decisions
+│   ├── engineering/           # Git workflow, C++14 standards, testing strategy
+│   ├── requirements/          # Overview, FR/NFR, use cases, glossary
+│   ├── testing/               # Test plan & test cases
+│   └── uml/                   # Use-case, class, activity, sequence diagrams
 ├── src/
-│   ├── models/
-│   │   ├── User.h / User.cpp
-│   │   ├── Customer.h / Customer.cpp
-│   │   ├── Admin.h / Admin.cpp
-│   │   ├── BankAccount.h / BankAccount.cpp
-│   │   └── Transaction.h / Transaction.cpp
-│   ├── services/
-│   │   ├── Bank.h / Bank.cpp
-│   │   ├── ATM.h / ATM.cpp
-│   │   └── AuthenticationService.h / AuthenticationService.cpp
-│   ├── storage/
-│   │   └── FileStorage.h / FileStorage.cpp
-│   ├── ui/
-│   │   └── ConsoleUI.h / ConsoleUI.cpp
+│   ├── models/                # User, Customer, Admin, BankAccount, Transaction
+│   ├── services/              # Bank, ATM, AuthenticationService
+│   ├── storage/               # FileStorage (CSV I/O)
+│   ├── ui/                    # ConsoleUI
 │   └── main.cpp
-├── data/
-│   ├── accounts.csv
-│   └── transactions.csv
-├── tests/
-│   └── test-cases.md
-├── .gitignore
+├── data/                      # accounts.csv, transactions.csv
+├── tests/                     # Test cases & future automated tests
+├── CONTRIBUTING.md
 ├── Makefile
 └── README.md
 ```
 
-## Components
-
-- **Models (`src/models/`)**: Core domain entities (`User`, `Customer`, `Admin`, `BankAccount`, `Transaction`).
-- **Services (`src/services/`)**: Business logic for banking operations (`Bank`), ATM session workflows (`ATM`), and credential verification (`AuthenticationService`).
-- **Storage (`src/storage/`)**: CSV file persistence (`FileStorage`) backed by `data/accounts.csv` and `data/transactions.csv`.
-- **UI (`src/ui/`)**: Interactive command-line interface (`ConsoleUI`).
-
 ## Build & Run
 
-Using `make`:
-
 ```bash
-make
+make clean && make
 ./atm
 ```
 
-To clean build artifacts:
+## Testing
 
 ```bash
-make clean
+make test
 ```
 
-## Documentation
+> **Current Limitation:** Automated unit tests are not yet implemented. Manual test cases are tracked in [tests/test-cases.md](tests/test-cases.md) and [docs/testing/test-cases.md](docs/testing/test-cases.md).
 
-- **Requirements**: [docs/requirements/project-overview.md](docs/requirements/project-overview.md)
-- **Architecture**: [docs/architecture/architecture.md](docs/architecture/architecture.md)
-- **Testing**: [docs/testing/test-plan.md](docs/testing/test-plan.md) & [tests/test-cases.md](tests/test-cases.md)
+## Contribution & Branching Policy
+
+- **`main`**: Protected, stable branch. Never commit or push directly to `main`.
+- **`organization`**: Project coordination workspace (not a development integration branch).
+- **Feature branches**: Branch from `main` using `feat/<desc>`, `fix/<desc>`, `docs/<desc>`, `test/<desc>`, or `refactor/<desc>`.
+- **Pull Requests**: Every change requires a PR targeting `main`, passing CI, and at least one teammate's review.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) and [docs/engineering/git-workflow.md](docs/engineering/git-workflow.md) for step-by-step instructions.
+
+## Documentation Navigation
+
+- [Contributing Guide](CONTRIBUTING.md)
+- [Git Workflow & Agile Process](docs/engineering/git-workflow.md)
+- [C++14 Development Standards](docs/engineering/development-standards.md)
+- [Testing Strategy](docs/engineering/testing-strategy.md)
+- [Requirements](docs/requirements/README.md)
+- [Architecture](docs/architecture/README.md)
+- [Testing Docs](docs/testing/README.md)
