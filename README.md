@@ -29,7 +29,7 @@ ATM-Banking-System/
 ├── docs/
 │   ├── architecture/          # System architecture & design decisions
 │   ├── engineering/           # Git workflow, C++14 standards, testing strategy
-│   ├── requirements/          # Overview, FR/NFR, use cases, glossary
+│   ├── requirements/          # Overview, FR/NFR, glossary, requirements PDF
 │   ├── testing/               # Test plan & test cases
 │   └── uml/                   # Use-case, class, activity, sequence diagrams
 ├── src/
@@ -76,5 +76,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [docs/engineering/git-workflow.md](do
 - [C++14 Development Standards](docs/engineering/development-standards.md)
 - [Testing Strategy](docs/engineering/testing-strategy.md)
 - [Requirements](docs/requirements/README.md)
+- [Use Case Diagram & Specification](docs/uml/use-case/use-case-diagram.md)
+- [Sequence Diagrams](docs/uml/sequence/README.md)
 - [Architecture](docs/architecture/README.md)
 - [Testing Docs](docs/testing/README.md)
