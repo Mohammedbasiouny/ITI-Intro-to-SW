@@ -1,5 +1,5 @@
 # Storage (`src/storage/`)
 
-**Purpose:** CSV persistence layer (`FileStorage`) for `data/accounts.csv` and `data/transactions.csv`.
+**Purpose:** CSV persistence layer (`FileManager`) for files under `data/`.
 
-- **TODO:** Implement CSV read/write operations in `FileStorage.h` and `FileStorage.cpp`.
+- **TODO:** Implement CSV read/write operations in `FileManager.cpp`.

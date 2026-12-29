@@ -1,5 +1,5 @@
 # Services (`src/services/`)
 
-**Purpose:** Business logic for banking operations (`Bank`, `ATM`, `AuthenticationService`).
+**Purpose:** Business logic for banking operations (`Bank`, `ATM`).
 
-- **TODO:** Implement service classes separated from UI and file storage.
+- **TODO:** Implement service methods separated from console UI and CSV file storage.

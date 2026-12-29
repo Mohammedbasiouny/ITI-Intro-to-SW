@@ -1,5 +1,5 @@
 # Domain Models (`src/models/`)
 
-**Purpose:** Core C++14 domain classes (`User`, `Customer`, `Admin`, `BankAccount`, `Transaction`).
+**Purpose:** Core C++14 domain classes (`User`, `Customer`, `Admin`, `Account`, `Card`, `Transaction`, `TransactionType`).
 
-- **TODO:** Implement header and source files for each model class.
+- **TODO:** Implement entity methods in each `.cpp` file without adding console or file I/O.

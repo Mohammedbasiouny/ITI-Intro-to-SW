@@ -7,10 +7,11 @@
 
 ## Architecture & Design
 - **Separation of concerns:**
-  - `src/models/`: Domain entities (`User`, `Customer`, `Admin`, `BankAccount`, `Transaction`).
-  - `src/services/`: Business logic (`Bank`, `ATM`, `AuthenticationService`).
-  - `src/storage/`: CSV persistence (`FileStorage`). Keep file I/O separate from business logic.
-  - `src/ui/`: Console interaction (`ConsoleUI`).
+  - `src/models/`: Domain entities (`User`, `Customer`, `Admin`, `Account`, `Card`, `Transaction`).
+  - `src/services/`: Business logic (`Bank`, `ATM`).
+  - `src/storage/`: CSV persistence (`FileManager`). Keep file I/O separate from business logic.
+  - `src/ui/`: Console interaction (`ATMSystem`).
+- Keep shared `.h` signatures aligned with the team; coordinate before modifying public interfaces.
 - Use private data members with controlled public interfaces.
 - Avoid unnecessary global state and duplicated business logic.
 

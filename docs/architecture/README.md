@@ -2,4 +2,5 @@
 
 **Purpose:** Store system architecture overview and key design decisions.
 
-- **TODO:** Populate `architecture.md` and `design-decisions.md`.
+- **Populated:** [design-decisions.md](design-decisions.md) — C++14 interface adjustments and open UML decisions.
+- **TODO:** Populate `architecture.md`.

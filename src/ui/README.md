@@ -1,5 +1,5 @@
 # Console UI (`src/ui/`)
 
-**Purpose:** Interactive command-line interface (`ConsoleUI`) for customers and admins.
+**Purpose:** Interactive command-line interface and controller (`ATMSystem`).
 
-- **TODO:** Implement menu navigation and input validation in `ConsoleUI.h` and `ConsoleUI.cpp`.
+- **TODO:** Implement menus, masked PIN entry, and input validation in `ATMSystem.cpp`.

@@ -2,14 +2,14 @@
 
 A C++14 console-based **ATM Banking System** developed for the ITI Software Engineering course by a 5-person team using Jira and GitHub.
 
-> **Project Status:** Repository structure, CI/CD, and engineering workflow are set up. Source files (`src/`), documentation (`docs/`), and CSV data (`data/`) are currently placeholders awaiting team implementation.
+> **Project Status:** Repository structure, C++14 class skeleton, shared interfaces, and CI/CD are set up. Feature implementations (`TODO` stubs) and CSV data (`data/`) are awaiting team implementation.
 
 ## Planned Scope & Features
 
-- **Authentication:** PIN-based customer and admin login (`AuthenticationService`).
+- **Authentication:** PIN-based customer and admin login (`ATM`, `Bank`).
 - **Customer Operations:** Balance inquiry, cash deposit, cash withdrawal, fund transfer, and transaction history.
 - **Admin Operations:** Account management and system oversight.
-- **Persistence:** CSV-backed storage (`data/accounts.csv`, `data/transactions.csv`) via `FileStorage`.
+- **Persistence:** CSV-backed storage (`data/accounts.csv`, `data/transactions.csv`) via `FileManager`.
 
 ## Technology
 
@@ -33,10 +33,10 @@ ATM-Banking-System/
 │   ├── testing/               # Test plan & test cases
 │   └── uml/                   # Use-case, class, activity, sequence diagrams
 ├── src/
-│   ├── models/                # User, Customer, Admin, BankAccount, Transaction
-│   ├── services/              # Bank, ATM, AuthenticationService
-│   ├── storage/               # FileStorage (CSV I/O)
-│   ├── ui/                    # ConsoleUI
+│   ├── models/                # User, Customer, Admin, Account, Card, Transaction
+│   ├── services/              # Bank, ATM
+│   ├── storage/               # FileManager (CSV I/O)
+│   ├── ui/                    # ATMSystem
 │   └── main.cpp
 ├── data/                      # accounts.csv, transactions.csv
 ├── tests/                     # Test cases & future automated tests
@@ -47,9 +47,17 @@ ATM-Banking-System/
 
 ## Build & Run
 
+**Linux / macOS / Git Bash:**
 ```bash
 make clean && make
 ./atm
+```
+
+**Windows (PowerShell / CMD with MinGW):**
+```powershell
+mingw32-make clean
+mingw32-make
+.\atm.exe
 ```
 
 ## Testing
@@ -76,6 +84,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [docs/engineering/git-workflow.md](do
 - [C++14 Development Standards](docs/engineering/development-standards.md)
 - [Testing Strategy](docs/engineering/testing-strategy.md)
 - [Requirements](docs/requirements/README.md)
+- [Class Diagram](docs/uml/class/README.md)
 - [Use Case Diagram & Specification](docs/uml/use-case/use-case-diagram.md)
 - [Sequence Diagrams](docs/uml/sequence/README.md)
 - [Architecture](docs/architecture/README.md)
