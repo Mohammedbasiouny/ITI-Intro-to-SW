@@ -1,17 +1,21 @@
 #include "models/Account.h"
 
-Account::Account(const std::string& accountNumber,
+#include <stdexcept>
+
+using namespace std;
+
+Account::Account(const string& accountNumber,
                  double balance,
                  const Card& card,
                  double withdrawnToday,
-                 const std::string& lastWithdrawDate)
+                 const string& lastWithdrawDate)
     : accountNumber(accountNumber),
       balance(balance),
       card(card),
       withdrawnToday(withdrawnToday),
       lastWithdrawDate(lastWithdrawDate) {}
 
-const std::string& Account::getAccountNumber() const {
+const string& Account::getAccountNumber() const {
     return accountNumber;
 }
 
@@ -28,20 +32,17 @@ double Account::getBalance() const {
 }
 
 void Account::deposit(double /*amount*/) {
-    // TODO: Implement deposit balance update (FR05 / FR17).
+    throw logic_error("TODO (FR05, FR17 / UC04): Account::deposit() is not implemented.");
 }
 
 bool Account::debit(double /*amount*/) {
-    // TODO: Implement debit validation and balance deduction (FR04, FR06, FR17).
-    return false;
+    throw logic_error("TODO (FR04, FR06, FR17 / UC03, UC05): Account::debit() is not implemented.");
 }
 
 bool Account::canWithdraw(double /*amount*/) const {
-    // TODO: Implement withdrawal checks: 100 EGP multiple, 8,000 EGP/day limit, balance (FR04, FR17).
-    return false;
+    throw logic_error("TODO (FR04, FR17 / UC03, UC17): Account::canWithdraw() is not implemented.");
 }
 
-std::string Account::getBasicInfo() const {
-    // TODO: Format basic account info without exposing PIN (FR16 / UC08).
-    return "";
+string Account::getBasicInfo() const {
+    throw logic_error("TODO (FR16 / UC08): Account::getBasicInfo() is not implemented.");
 }

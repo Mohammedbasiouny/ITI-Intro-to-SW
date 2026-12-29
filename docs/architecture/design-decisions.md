@@ -6,6 +6,7 @@ The shared `.h` files match [class-diagram.pdf](../uml/class/class-diagram.pdf),
 - **Virtual destructor & constructors:** Added `virtual ~User() = default;` (required for an abstract C++ base class) and constructors across `User`, `Customer`, `Admin`, `Card`, `Account`, `Transaction`, `ATM`, `FileManager`, and `ATMSystem`.
 - **Pass by reference in `FileManager`:** `load(Bank& bank, ATM& atm)` and `save(const Bank& bank, const ATM& atm)` take references instead of values so `load` populates live objects and `save` avoids copies.
 - **Minimal private-field accessors:** Added `Account::getAccountNumber()`, `Account::getCard()`, `Card::getCardNumber()`, and `Transaction` getters so `Bank` and `ATMSystem` can look up and inspect records without breaking private encapsulation.
+- **Non-silent `TODO` stubs:** Unimplemented methods throw `std::logic_error("TODO ...")` instead of silently returning `false`, `""`, or `nullptr`; feature owners replace these stubs with normal return logic when implementing their tasks.
 
 ## 2. Unresolved UML / Interface Decisions for Team Agreement
 1. **`Bank::createCustomer` parameters (`UC11`):** Class Diagram defines `createCustomer(name, initialPin)`, whereas `UC11` also collects initial balance and optional custom account/card numbers.

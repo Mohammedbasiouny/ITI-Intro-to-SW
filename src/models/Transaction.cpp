@@ -1,11 +1,15 @@
 #include "models/Transaction.h"
 
+#include <stdexcept>
+
+using namespace std;
+
 Transaction::Transaction(int id,
                          TransactionType type,
                          double amount,
-                         const std::string& dateTime,
-                         const std::string& sourceAcc,
-                         const std::string& targetAcc)
+                         const string& dateTime,
+                         const string& sourceAcc,
+                         const string& targetAcc)
     : id(id),
       type(type),
       amount(amount),
@@ -25,19 +29,18 @@ double Transaction::getAmount() const {
     return amount;
 }
 
-const std::string& Transaction::getDateTime() const {
+const string& Transaction::getDateTime() const {
     return dateTime;
 }
 
-const std::string& Transaction::getSourceAcc() const {
+const string& Transaction::getSourceAcc() const {
     return sourceAcc;
 }
 
-const std::string& Transaction::getTargetAcc() const {
+const string& Transaction::getTargetAcc() const {
     return targetAcc;
 }
 
-std::string Transaction::toReceipt() const {
-    // TODO: Format transaction receipt for display (FR09 / UC18).
-    return "";
+string Transaction::toReceipt() const {
+    throw logic_error("TODO (FR09 / UC18): Transaction::toReceipt() is not implemented.");
 }

@@ -1,7 +1,9 @@
 #include "models/User.h"
 
-User::User(int id, const std::string& name) : id(id), name(name) {}
+using namespace std;
 
-const std::string& User::getName() const {
+User::User(int id, const string& name) : id(id), name(name) {}
+
+const string& User::getName() const {
     return name;
 }

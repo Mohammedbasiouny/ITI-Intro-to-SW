@@ -2,26 +2,27 @@
 
 #include "models/Transaction.h"
 #include "services/Bank.h"
+#include <stdexcept>
+
+using namespace std;
 
 ATM::ATM(Bank& bank, double initialCash)
     : availableCash(initialCash), bank(bank) {}
 
-bool ATM::login(const std::string& /*cardNo*/, const std::string& /*pin*/) {
-    // TODO: Implement customer card login session (FR01, FR02 / UC01).
-    return false;
+bool ATM::login(const string& /*cardNo*/, const string& /*pin*/) {
+    throw logic_error("TODO (FR01, FR02 / UC01, UC16): ATM::login() is not implemented.");
 }
 
 void ATM::logout() {
-    // TODO: Clear currentCardNo session (FR10 / UC09).
+    throw logic_error("TODO (FR10 / UC09): ATM::logout() is not implemented.");
 }
 
 bool ATM::withdraw(double /*amount*/) {
-    // TODO: Validate ATM cash and delegate withdrawal to Bank (FR04, FR17 / UC03).
-    return false;
+    throw logic_error("TODO (FR04, FR17 / UC03): ATM::withdraw() is not implemented.");
 }
 
 void ATM::refill(double /*amount*/) {
-    // TODO: Validate positive amount and add to availableCash (FR14 / UC13).
+    throw logic_error("TODO (FR14 / UC13): ATM::refill() is not implemented.");
 }
 
 double ATM::getCash() const {
@@ -29,5 +30,5 @@ double ATM::getCash() const {
 }
 
 void ATM::printReceipt(const Transaction& /*t*/) const {
-    // TODO: Display transaction receipt (FR09 / UC18).
+    throw logic_error("TODO (FR09 / UC18): ATM::printReceipt() is not implemented.");
 }

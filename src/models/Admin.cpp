@@ -1,16 +1,19 @@
 #include "models/Admin.h"
 
+#include <stdexcept>
+
+using namespace std;
+
 Admin::Admin(int id,
-             const std::string& name,
-             const std::string& username,
-             const std::string& password)
+             const string& name,
+             const string& username,
+             const string& password)
     : User(id, name), username(username), password(password) {}
 
-bool Admin::authenticate(const std::string& /*u*/, const std::string& /*p*/) const {
-    // TODO: Implement administrator credential verification (FR11 / UC10).
-    return false;
+bool Admin::authenticate(const string& /*u*/, const string& /*p*/) const {
+    throw logic_error("TODO (FR11 / UC10): Admin::authenticate() is not implemented.");
 }
 
-std::string Admin::getRole() const {
+string Admin::getRole() const {
     return "Admin";
 }

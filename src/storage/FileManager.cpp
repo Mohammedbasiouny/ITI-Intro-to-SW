@@ -2,13 +2,16 @@
 
 #include "services/ATM.h"
 #include "services/Bank.h"
+#include <stdexcept>
 
-FileManager::FileManager(const std::string& dataDir) : dataDir(dataDir) {}
+using namespace std;
+
+FileManager::FileManager(const string& dataDir) : dataDir(dataDir) {}
 
 void FileManager::load(Bank& /*bank*/, ATM& /*atm*/) {
-    // TODO: Load persisted CSV state from dataDir into bank and atm (NFR05).
+    throw logic_error("TODO (NFR05): FileManager::load() is not implemented.");
 }
 
 void FileManager::save(const Bank& /*bank*/, const ATM& /*atm*/) {
-    // TODO: Save bank and atm state to CSV files under dataDir (NFR05).
+    throw logic_error("TODO (NFR05): FileManager::save() is not implemented.");
 }

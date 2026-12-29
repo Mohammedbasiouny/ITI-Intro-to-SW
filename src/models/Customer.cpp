@@ -1,12 +1,14 @@
 #include "models/Customer.h"
 
-Customer::Customer(int id, const std::string& name, const std::string& accountNumber)
+using namespace std;
+
+Customer::Customer(int id, const string& name, const string& accountNumber)
     : User(id, name), accountNumber(accountNumber) {}
 
-const std::string& Customer::getAccountNumber() const {
+const string& Customer::getAccountNumber() const {
     return accountNumber;
 }
 
-std::string Customer::getRole() const {
+string Customer::getRole() const {
     return "Customer";
 }

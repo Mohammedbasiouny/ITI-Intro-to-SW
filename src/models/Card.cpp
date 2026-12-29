@@ -1,7 +1,11 @@
 #include "models/Card.h"
 
-Card::Card(const std::string& cardNumber,
-           const std::string& pin,
+#include <stdexcept>
+
+using namespace std;
+
+Card::Card(const string& cardNumber,
+           const string& pin,
            int failedAttempts,
            bool blocked)
     : cardNumber(cardNumber),
@@ -9,22 +13,20 @@ Card::Card(const std::string& cardNumber,
       failedAttempts(failedAttempts),
       blocked(blocked) {}
 
-const std::string& Card::getCardNumber() const {
+const string& Card::getCardNumber() const {
     return cardNumber;
 }
 
-bool Card::verifyPin(const std::string& /*pin*/) {
-    // TODO: Implement PIN verification and 3-attempt blocking rule (FR01, FR02).
-    return false;
+bool Card::verifyPin(const string& /*pin*/) {
+    throw logic_error("TODO (FR01, FR02 / UC01, UC16): Card::verifyPin() is not implemented.");
 }
 
-bool Card::changePin(const std::string& /*oldPin*/, const std::string& /*newPin*/) {
-    // TODO: Implement 4-digit PIN change validation (FR07 / UC06).
-    return false;
+bool Card::changePin(const string& /*oldPin*/, const string& /*newPin*/) {
+    throw logic_error("TODO (FR07 / UC06): Card::changePin() is not implemented.");
 }
 
 void Card::resetFailedAttempts() {
-    // TODO: Reset failedAttempts counter to 0 (UC01 / UC12).
+    throw logic_error("TODO (FR01, FR13 / UC01, UC12): Card::resetFailedAttempts() is not implemented.");
 }
 
 bool Card::isBlocked() const {
@@ -32,5 +34,5 @@ bool Card::isBlocked() const {
 }
 
 void Card::setBlocked(bool /*state*/) {
-    // TODO: Update card blocked state (FR02 / FR13).
+    throw logic_error("TODO (FR02, FR13 / UC12, UC16): Card::setBlocked() is not implemented.");
 }

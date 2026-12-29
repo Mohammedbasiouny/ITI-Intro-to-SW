@@ -1,41 +1,38 @@
 #include "ui/ATMSystem.h"
 
 #include <iostream>
+#include <stdexcept>
 
-ATMSystem::ATMSystem(const std::string& dataDir)
+using namespace std;
+
+ATMSystem::ATMSystem(const string& dataDir)
     : bank(), atm(bank), files(dataDir) {}
 
 void ATMSystem::run() {
-    files.load(bank, atm);
-    std::cout << "ATM Banking System foundation ready (ATM cash: "
-              << atm.getCash() << " EGP).\n";
-    // TODO: Implement welcome menu loop and exit persistence (NFR01, NFR09).
+    cout << "ATM Banking System skeleton ready (ATM cash: "
+         << atm.getCash() << " EGP).\n";
 }
 
-bool ATMSystem::loginCustomer(const std::string& /*cardNo*/, const std::string& /*pin*/) {
-    // TODO: Implement customer login flow via atm.login() (FR01 / UC01).
-    return false;
+bool ATMSystem::loginCustomer(const string& /*cardNo*/, const string& /*pin*/) {
+    throw logic_error("TODO (FR01 / UC01): ATMSystem::loginCustomer() is not implemented.");
 }
 
-bool ATMSystem::loginAdmin(const std::string& /*username*/, const std::string& /*password*/) {
-    // TODO: Implement admin login flow via bank.authenticateAdmin() (FR11 / UC10).
-    return false;
+bool ATMSystem::loginAdmin(const string& /*username*/, const string& /*password*/) {
+    throw logic_error("TODO (FR11 / UC10): ATMSystem::loginAdmin() is not implemented.");
 }
 
 void ATMSystem::customerMenu() {
-    // TODO: Implement customer menu (FR03-FR10, FR16).
+    throw logic_error("TODO (FR03-FR10, FR16 / NFR01): ATMSystem::customerMenu() is not implemented.");
 }
 
 void ATMSystem::adminMenu() {
-    // TODO: Implement admin menu (FR10, FR12-FR15, FR18, FR19).
+    throw logic_error("TODO (FR10, FR12-FR15, FR18, FR19 / NFR01): ATMSystem::adminMenu() is not implemented.");
 }
 
-std::string ATMSystem::readHiddenPin() {
-    // TODO: Implement masked PIN/password input (NFR03).
-    return "";
+string ATMSystem::readHiddenPin() {
+    throw logic_error("TODO (NFR03): ATMSystem::readHiddenPin() is not implemented.");
 }
 
 double ATMSystem::readValidAmount() {
-    // TODO: Implement safe numeric amount input validation (NFR09).
-    return 0.0;
+    throw logic_error("TODO (NFR09): ATMSystem::readValidAmount() is not implemented.");
 }
