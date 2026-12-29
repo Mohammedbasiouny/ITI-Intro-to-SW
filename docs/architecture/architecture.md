@@ -72,9 +72,58 @@ flowchart TD
 
 ---
 
-## 7. Persistence
+## 7. Persistence & Data Model (ERD)
 
 `FileManager` loads and saves local CSV files in `data/` (`data/accounts.csv`, `data/transactions.csv`, plus any agreed ATM cash / admin storage). `load()` and `save()` return `bool` so missing files, malformed rows, or write failures are surfaced cleanly (`NFR05`, `ATM-28`, `ATM-29`).
+
+```mermaid
+erDiagram
+    CUSTOMER {
+        int id PK
+        string name
+        string accountNumber FK,UK "1:1 link to Account"
+    }
+
+    ACCOUNT {
+        string accountNumber PK
+        double balance
+        double withdrawnToday
+        string lastWithdrawDate "YYYY-MM-DD"
+    }
+
+    CARD {
+        string cardNumber PK
+        string accountNumber FK,UK "Owned 1:1 by Account"
+        string pin "4 digits"
+        int failedAttempts "0..3"
+        bool blocked
+    }
+
+    TRANSACTION {
+        int id PK
+        string type "WITHDRAWAL | DEPOSIT | TRANSFER"
+        double amount
+        string dateTime
+        string sourceAcc FK "Account.accountNumber"
+        string targetAcc FK "Nullable; used for TRANSFER"
+    }
+
+    ADMIN {
+        int id PK
+        string name
+        string username UK
+        string password
+    }
+
+    ATM_STATE {
+        double availableCash "Persisted ATM cash balance"
+    }
+
+    CUSTOMER ||--|| ACCOUNT : "holds"
+    ACCOUNT ||--|| CARD : "owns"
+    ACCOUNT ||--o{ TRANSACTION : "source (sourceAcc)"
+    ACCOUNT |o--o{ TRANSACTION : "target (targetAcc)"
+```
 
 ---
 
