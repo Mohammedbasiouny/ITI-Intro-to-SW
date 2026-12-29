@@ -43,7 +43,11 @@ See [docs/architecture/architecture.md](docs/architecture/architecture.md) for t
 - A C++14-compliant `g++` compiler (e.g., GCC on Linux/macOS or MSYS2/MinGW-w64 on Windows).
 - GNU Make (`make` on Linux/macOS/Git Bash, or `mingw32-make` on Windows PowerShell/CMD).
 
-### Linux / macOS / Git Bash
+### Quick Run (One Command, Like `npm run dev`)
+- **Windows (CMD or PowerShell):** `.\run.bat` (or `run` in CMD)
+- **Git Bash / Linux / macOS:** `./run.sh`
+
+### Linux / macOS / Git Bash (`make`)
 ```bash
 make clean && make
 ./atm
