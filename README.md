@@ -80,6 +80,9 @@ Read these three documents first (in order):
 ## Contributing & Documentation Map
 
 - Never commit or push directly to `main`. Branch from `main` using `feat/<desc>`, `fix/<desc>`, `docs/<desc>`, `test/<desc>`, or `refactor/<desc>`, verify `make clean && make` locally, and open a Pull Request referencing your Jira ID.
+- **Quick Git helpers:**
+  - Sync safely with `origin/main`: `.\sync.bat` (Windows) or `./sync.sh` (Git Bash / Linux / macOS)
+  - Commit safely (blocks `main`, formats Conventional Commits): `.\commit.bat` (Windows) or `./commit.sh` (Git Bash / Linux / macOS)
 - Coordinate with the team before modifying public signatures in shared `.h` files.
 
 ### Key Links
