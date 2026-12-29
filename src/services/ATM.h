@@ -12,6 +12,8 @@ public:
 
     bool login(const std::string& cardNo, const std::string& pin);
     void logout();
+    const std::string& getCurrentCardNo() const;
+
     bool withdraw(double amount);
     void refill(double amount);
     double getCash() const;

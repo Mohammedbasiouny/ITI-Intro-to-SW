@@ -13,8 +13,13 @@ public:
     Bank() = default;
 
     Admin* authenticateAdmin(const std::string& u, const std::string& p);
-    Customer* createCustomer(const std::string& name, const std::string& initialPin);
+    Customer* createCustomer(const std::string& name,
+                             const std::string& initialPin,
+                             double initialBalance = 0.0,
+                             const std::string& accNo = "",
+                             const std::string& cardNo = "");
     Account* findAccount(const std::string& accNo);
+    Account* findAccountByCard(const std::string& cardNo);
     Card* findCard(const std::string& cardNo);
 
     bool deposit(const std::string& accNo, double amount);

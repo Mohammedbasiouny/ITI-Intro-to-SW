@@ -1,6 +1,6 @@
 # Architecture Documentation
 
-**Purpose:** Store system architecture overview and key design decisions.
+**Purpose:** System architecture overview and key implementation decisions for the **ATM Banking System**.
 
-- **Populated:** [design-decisions.md](design-decisions.md) — C++14 interface adjustments and open UML decisions.
-- **TODO:** Populate `architecture.md`.
+- [System Architecture](architecture.md) — Overview, folder structure, class responsibilities, data/execution flows, and current limitations.
+- [Design Decisions & UML Resolution](design-decisions.md) — C++14 interface adjustments, resolved UML conflicts, and pending team decisions.

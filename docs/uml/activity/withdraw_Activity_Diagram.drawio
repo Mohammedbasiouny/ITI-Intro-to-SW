@@ -154,7 +154,7 @@
         <mxCell id="3_TulZ8LXvPUv8WZvIc8-54" edge="1" parent="1" source="3_TulZ8LXvPUv8WZvIc8-47" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;endFill=1;" target="3_TulZ8LXvPUv8WZvIc8-48">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="3_TulZ8LXvPUv8WZvIc8-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="remove amount from daily withdraw amount&amp;nbsp;" vertex="1">
+        <mxCell id="3_TulZ8LXvPUv8WZvIc8-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="add amount to daily withdraw amount" vertex="1">
           <mxGeometry height="40" width="130" x="530" y="1260" as="geometry" />
         </mxCell>
         <mxCell id="3_TulZ8LXvPUv8WZvIc8-55" edge="1" parent="1" source="3_TulZ8LXvPUv8WZvIc8-48" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;endFill=1;" target="3_TulZ8LXvPUv8WZvIc8-49">

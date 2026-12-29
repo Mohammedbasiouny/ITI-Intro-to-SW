@@ -8,10 +8,10 @@ using namespace std;
 
 FileManager::FileManager(const string& dataDir) : dataDir(dataDir) {}
 
-void FileManager::load(Bank& /*bank*/, ATM& /*atm*/) {
-    throw logic_error("TODO (NFR05): FileManager::load() is not implemented.");
+bool FileManager::load(Bank& /*bank*/, ATM& /*atm*/) {
+    throw logic_error("TODO (ATM-28, ATM-29 / NFR05): FileManager::load() is not implemented.");
 }
 
-void FileManager::save(const Bank& /*bank*/, const ATM& /*atm*/) {
-    throw logic_error("TODO (NFR05): FileManager::save() is not implemented.");
+bool FileManager::save(const Bank& /*bank*/, const ATM& /*atm*/) {
+    throw logic_error("TODO (ATM-28, ATM-29 / NFR04, NFR05): FileManager::save() is not implemented.");
 }

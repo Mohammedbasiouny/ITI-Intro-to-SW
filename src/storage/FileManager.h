@@ -10,8 +10,8 @@ class FileManager {
 public:
     explicit FileManager(const std::string& dataDir = "data");
 
-    void load(Bank& bank, ATM& atm);
-    void save(const Bank& bank, const ATM& atm);
+    bool load(Bank& bank, ATM& atm);
+    bool save(const Bank& bank, const ATM& atm);
 
 private:
     std::string dataDir;

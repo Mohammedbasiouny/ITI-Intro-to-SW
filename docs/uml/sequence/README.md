@@ -28,3 +28,9 @@ The customer authenticates, then enters the destination account and amount. An `
 | `alt` authentication outcome | Eject card or show main menu |
 | `alt` validations | Each failure shows an error and changes nothing |
 | `alt` save result | Receipt on success; rollback on failure |
+
+## Alignment Notes (ATM-30)
+
+- No editable PlantUML/Draw.io source files exist in the repository for these `.svg` exports, so the exported SVGs are kept as historical reference.
+- **Session behavior:** Step 70 shows `ejectCard() <<logout>>` immediately after one transaction; per `FR10`, `UC01`, and `UC09`, the customer remains in the menu until explicitly choosing Log Out.
+- **Class names:** Implementation follows [class-diagram.pdf](../class/class-diagram.pdf) (`Bank`, `ATM`, `Account`, `Card`, `FileManager`) rather than the sequence-diagram participant split (`AuthService`, `WithdrawalService`, `TransferService`, `AccountRepository`, `TransactionRepository`).

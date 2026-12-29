@@ -1,7 +1,7 @@
 # Storage (`src/storage/`)
 
-> **Jira Ownership Note:** No Jira task-to-teammate assignment table exists in the repository; assign the persistence Jira ticket on the team board.
+See [docs/TEAM-WORK.md](../../docs/TEAM-WORK.md) and Jira for live statuses and assignments.
 
-| Class | Responsibility | Depends On | Feature Scope |
+| Class | Responsibility | Depends On | Primary Jira Tasks |
 | :--- | :--- | :--- | :--- |
-| `FileManager` | Loads and saves `Bank` and `ATM` state as CSV files in `data/` | `Bank`, `ATM` | `NFR05` |
+| `FileManager` | Loads and saves `Bank` and `ATM` state as CSV files in `data/`, returning `bool` on success/failure | `Bank`, `ATM` | `ATM-28`, `ATM-29` (Ahmed) |

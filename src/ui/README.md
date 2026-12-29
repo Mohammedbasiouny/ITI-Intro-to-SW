@@ -1,7 +1,7 @@
 # Console UI (`src/ui/`)
 
-> **Jira Ownership Note:** No Jira task-to-teammate assignment table exists in the repository; assign console UI Jira tickets on the team board.
+See [docs/TEAM-WORK.md](../../docs/TEAM-WORK.md) and Jira for live statuses and assignments.
 
-| Class | Responsibility | Depends On | Feature Scope |
+| Class | Responsibility | Depends On | Primary Jira Tasks |
 | :--- | :--- | :--- | :--- |
-| `ATMSystem` | Owns `Bank`, `ATM`, `FileManager`; handles console menus, masked PIN input, and safe user input | `Bank`, `ATM`, `FileManager` | `FR01`–`FR19`, `NFR01`, `NFR03`, `NFR09` |
+| `ATMSystem` | Owns `Bank`, `ATM`, `FileManager`; displays menus, validates input, masks PINs, and connects UI to services | `Bank`, `ATM`, `FileManager` | `ATM-31` (Eyad), `ATM-32` (Abdelrahman) |

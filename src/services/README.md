@@ -1,8 +1,8 @@
 # Services (`src/services/`)
 
-> **Jira Ownership Note:** No Jira task-to-teammate assignment table exists in the repository; assign specific Jira tickets on the team board.
+See [docs/TEAM-WORK.md](../../docs/TEAM-WORK.md) and Jira for live statuses and assignments.
 
-| Class | Responsibility | Depends On | Feature Scope |
+| Class | Responsibility | Depends On | Primary Jira Tasks |
 | :--- | :--- | :--- | :--- |
-| `Bank` | Owns `accounts`, `customers`, `admins`, `transactions`; enforces banking operations and lookups | `Account`, `Customer`, `Admin`, `Transaction` | `FR04`–`FR08`, `FR11`–`FR13`, `FR15`, `FR17`, `FR19` |
-| `ATM` | Tracks `availableCash` and active `currentCardNo` session; handles cash withdrawal, refill, and receipts | `Bank`, `Transaction` | `FR01`–`FR02`, `FR04`, `FR09`–`FR10`, `FR14`, `FR17`–`FR18` |
+| `Bank` | Owns `accounts`, `customers`, `admins`, `transactions`; coordinates account operations and lookups | `Account`, `Customer`, `Admin`, `Transaction` | `ATM-21`/`ATM-27` (Eyad), `ATM-22`/`ATM-26` (Mohamed), `ATM-24`/`ATM-25` (Ahmed) |
+| `ATM` | Tracks `availableCash` and active `currentCardNo` session; handles login/logout, withdrawals, refills, and receipts | `Bank`, `Transaction` | `ATM-21` (Eyad), `ATM-25` (Ahmed) |
