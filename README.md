@@ -44,8 +44,8 @@ See [docs/architecture/architecture.md](docs/architecture/architecture.md) for t
 - GNU Make (`make` on Linux/macOS/Git Bash, or `mingw32-make` on Windows PowerShell/CMD).
 
 ### Quick Run (One Command, Like `npm run dev`)
-- **Windows (CMD or PowerShell):** `.\run.bat` (or `run` in CMD)
-- **Git Bash / Linux / macOS:** `./run.sh`
+- **Windows (CMD / PowerShell):** `dev` (or `.\dev.bat run`)
+- **Git Bash / Linux / macOS:** `./dev.sh` (or `./dev.sh run`)
 
 ### Linux / macOS / Git Bash (`make`)
 ```bash
@@ -80,9 +80,9 @@ Read these three documents first (in order):
 ## Contributing & Documentation Map
 
 - Never commit or push directly to `main`. Branch from `main` using `feat/<desc>`, `fix/<desc>`, `docs/<desc>`, `test/<desc>`, or `refactor/<desc>`, verify `make clean && make` locally, and open a Pull Request referencing your Jira ID.
-- **Quick Git helpers:**
-  - Sync safely with `origin/main`: `.\sync.bat` (Windows) or `./sync.sh` (Git Bash / Linux / macOS)
-  - Commit safely (blocks `main`, formats Conventional Commits): `.\commit.bat` (Windows) or `./commit.sh` (Git Bash / Linux / macOS)
+- **Quick Git helpers** (same `dev` script):
+  - Sync safely with `origin/main`: `dev sync` (`.\dev.bat sync` / `./dev.sh sync`)
+  - Commit safely (blocks `main`, formats Conventional Commits): `dev commit` (`.\dev.bat commit` / `./dev.sh commit`)
 - Coordinate with the team before modifying public signatures in shared `.h` files.
 
 ### Key Links
