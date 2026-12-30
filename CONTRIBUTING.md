@@ -16,7 +16,10 @@ Welcome! This guide explains how our 5-person team collaborates on the **ATM Ban
 3. **Make small, focused commits** using [Conventional Commits](docs/engineering/git-workflow.md#commit-conventions).
 4. **Build and test locally** before pushing:
    ```bash
+   # Linux / macOS / Git Bash:
    make clean && make
+   # Windows PowerShell / CMD (MinGW):
+   mingw32-make clean; mingw32-make
    ```
 5. **Push and open a Pull Request** targeting `main`.
 

@@ -1,5 +1,7 @@
 # Storage (`src/storage/`)
 
-**Purpose:** CSV persistence layer (`FileStorage`) for `data/accounts.csv` and `data/transactions.csv`.
+See [docs/TEAM-WORK.md](../../docs/TEAM-WORK.md) and Jira for live statuses and assignments.
 
-- **TODO:** Implement CSV read/write operations in `FileStorage.h` and `FileStorage.cpp`.
+| Class | Responsibility | Depends On | Primary Jira Tasks |
+| :--- | :--- | :--- | :--- |
+| `FileManager` | Loads and saves `Bank` and `ATM` state as CSV files in `data/`, returning `bool` on success/failure | `Bank`, `ATM` | `ATM-28`, `ATM-29` (Ahmed) |
