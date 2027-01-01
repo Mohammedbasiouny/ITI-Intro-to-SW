@@ -1,6 +1,8 @@
 #include "models/Account.h"
 
 #include <stdexcept>
+#include <iomanip>
+#include <sstream>
 
 using namespace std;
 
@@ -44,5 +46,11 @@ bool Account::canWithdraw(double /*amount*/) const {
 }
 
 string Account::getBasicInfo() const {
-    throw logic_error("TODO (FR16 / UC08): Account::getBasicInfo() is not implemented.");
+    ostringstream out;
+
+    out << "Account number: " << accountNumber << "\n"
+        << "Balance: " << fixed << setprecision(2)
+        << balance << " EGP\n";
+
+    return out.str();
 }
