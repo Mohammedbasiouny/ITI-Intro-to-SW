@@ -1,6 +1,9 @@
 #include "models/Transaction.h"
 
-#include <stdexcept>
+//#include <stdexcept>
+#include <iomanip>
+#include <sstream>
+
 
 using namespace std;
 
@@ -42,5 +45,27 @@ const string& Transaction::getTargetAcc() const {
 }
 
 string Transaction::toReceipt() const {
-    throw logic_error("TODO (FR09 / UC18): Transaction::toReceipt() is not implemented.");
+    ostringstream out;
+    out << "----- Receipt -----\n"
+        << "Transaction ID: " << id << "\n"
+        << "Date: " << dateTime << "\n";
+
+    switch (type) {
+        case TransactionType::WITHDRAWAL:
+            out << "Type: Withdrawal\n";
+            break;
+        case TransactionType::DEPOSIT:
+            out << "Type: Deposit\n";
+            break;
+        case TransactionType::TRANSFER:
+            out << "Type: Transfer\n";
+            break;
+    }
+
+    out << "Account: " << sourceAcc << "\n";
+    if (!targetAcc.empty()) {
+        out << "To account: " << targetAcc << "\n";
+    }
+    out << "Amount: " << fixed << setprecision(2) << amount << " EGP\n";
+    return out.str();
 }
